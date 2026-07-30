@@ -117,14 +117,11 @@ python main.py
 
 ## Screenshots
 
-You can add screenshots of:
-
-- Main Menu
-- Gameplay
-- Multiplayer Mode
-- Power-Ups
-- Game Over Screen
-
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
 ---
 
 ## Future Improvements
